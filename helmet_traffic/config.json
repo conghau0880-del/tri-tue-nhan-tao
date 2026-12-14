@@ -1,0 +1,13 @@
+{
+  "source": "../du_lieu_dau_vao",
+  "weights": "models/best.pt",
+  "output": "results",
+  "confidence": 0.25,
+  "dark_head_rule": false,
+  "imgsz": 640,
+  "window": 12,
+  "min_evidence": 5,
+  "violation_ratio": 0.75,
+  "max_missed": 15,
+  "device": "cpu"
+}

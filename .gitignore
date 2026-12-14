@@ -218,3 +218,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Traffic Vision local output
+web_test/runtime/*
+!web_test/runtime/.gitkeep
+helmet_traffic/training/
+helmet_traffic/results/
+du_lieu_dau_vao/*
+!du_lieu_dau_vao/.gitkeep

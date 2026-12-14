@@ -1,0 +1,1509 @@
+{
+  "train_before": 774,
+  "train_kept": 474,
+  "validation": 117,
+  "test": 78,
+  "removed": 300,
+  "exclusions": [
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0950_jpg.rf.i5dEPUI2zJaqKlrk1jQI.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\test\\Image1053_jpg.rf.UjBCZjN4e0YxrjZLvrxI.jpg",
+      "reason": "similar_to_validation_or_test"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0831_jpg.rf.bui0rYHGc5j55gZ9NaDV.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\val\\Image0830_jpg.rf.yJyKx9e71aV5Qj4Z20lW.jpg",
+      "reason": "similar_to_validation_or_test"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0737_jpg.rf.0H2rK8tXrnEkFojRgYQq.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\val\\Image0735_jpg.rf.gflEwUX9sFisLVyWUf3J.jpg",
+      "reason": "similar_to_validation_or_test"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0793_jpg.rf.hRxq5tW7ZXhMZTZjt2U2.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\val\\Image0792_jpg.rf.VuBLfKLTLBhsKDM9qK3z.jpg",
+      "reason": "similar_to_validation_or_test"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1120_jpg.rf.CxHV9dsJKvjBtXkux2xG.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1121_jpg.rf.m9or2SGi9B0gvuUi3PBm.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0961_jpg.rf.InEEIrfPHrELQ37eOPNP.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0960_jpg.rf.Yahcep6hSKYCdEcuGRsA.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0959_jpg.rf.uwXMRxtqrkhSb0y1q3V9.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0960_jpg.rf.Yahcep6hSKYCdEcuGRsA.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1117_jpg.rf.YB4poaIgV9EJbC7rDRLI.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1124_jpg.rf.E4MkpuHhDorqTbSbjBVk.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1138_jpg.rf.DB2uPVWv0H5t2Encpzuv.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1140_jpg.rf.lXPE5UivkNeXptlGAVLW.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1139_jpg.rf.g6mpFiEXZyxVAycr0mEC.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1140_jpg.rf.lXPE5UivkNeXptlGAVLW.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1012_jpg.rf.KM1DHihSQ6Xy2IDuE8G2.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1013_jpg.rf.ruqqEnRFsfc7ALkO7c8z.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0844_jpg.rf.UarXwXooEZ3CN45RwORu.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0843_jpg.rf.bYwI8bGbD9DKlMqLXbPt.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1022_jpg.rf.0iVHhtXAfqhrDj0n8fZS.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1023_jpg.rf.s2cWCS0yycynB9Sqc63v.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1080_jpg.rf.i929tXjjlKeKM6ORIGGy.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1078_jpg.rf.fThCsBMnUA5llLEqDEyW.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0888_jpg.rf.6VOwsqZHGV4rQ9uWAxSY.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0889_jpg.rf.58JTjr0ByBm7IrTRwXq9.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1006_jpg.rf.s3uMljWJWSkr5lGjz9yf.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0995_jpg.rf.rEOjqV6ILOMSseaMqhMz.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0387_jpg.rf.FdIHek2vNHltvbPMyqQ7.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0434_jpg.rf.8KJD9ie4PYj6PM6w5n1U.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0912_jpg.rf.6Wj8OUb8PIGYzk3hfBrS.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0911_jpg.rf.dKka4ZiWM8JE5xUFsZfC.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1094_jpg.rf.QyF4f9y9rxV8xdQF412D.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1096_jpg.rf.uDO3tOYCC1iDH3ZqWmyb.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1017_jpg.rf.uQEFNenXc7irfLLk89Cp.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1028_jpg.rf.cHNbQIQ1q0QYIN0kMFN0.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0914_jpg.rf.iSnNh1Er96y9mjxNZq1b.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0911_jpg.rf.dKka4ZiWM8JE5xUFsZfC.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1095_jpg.rf.JcCBotWMxnowjzdxlUuN.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1096_jpg.rf.uDO3tOYCC1iDH3ZqWmyb.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0418_jpg.rf.ZRHPtO0xBB7AO1h3Wo5o.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0421_jpg.rf.Dal20hlL2KqzfloHpzAP.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0395_jpg.rf.H9xBqEVpAGsv2jcWkNpK.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0383_jpg.rf.ztsGUsWPalPsr52Nq7X5.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0976_jpg.rf.uWx16VoKFjpCoGdpnybR.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0975_jpg.rf.5E661Loh1uzM3Y4CFhL5.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0392_jpg.rf.kCpvf1XwRES1nmss0EWf.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0391_jpg.rf.heEqboJVXlYXJpXqpJ5g.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0420_jpg.rf.eq6dQaycZ6bQSVwt7tHw.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0421_jpg.rf.Dal20hlL2KqzfloHpzAP.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1093_jpg.rf.nduDpIv02HCy2rgi9xkP.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1092_jpg.rf.cTkl2vqKxIskj2wj1PWX.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0398_jpg.rf.uWL0P9i78YaJd1pHJn6d.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0396_jpg.rf.MUTk7vp8Qc4MopDhyjMJ.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1039_jpg.rf.8lnV8KOUAWwc7tAjzB5E.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1028_jpg.rf.cHNbQIQ1q0QYIN0kMFN0.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0409_jpg.rf.E4Si6zENSeBkMFm81xOT.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0411_jpg.rf.AU8ZhmGh96Vr0b120P8j.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0407_jpg.rf.LA2RoDXbb1m26eKSSSg6.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0421_jpg.rf.Dal20hlL2KqzfloHpzAP.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0917_jpg.rf.0VyjlTW5ovGJ6iVyx5j0.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0916_jpg.rf.muSdnTshBFIveegNykRF.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0597_jpg.rf.gCq4Gb3BfDzaZ4sP3goZ.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0598_jpg.rf.GWAoyWajw8m8OxPSclAX.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0847_jpg.rf.ASUwK5FpkzK50el9wj9Q.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0834_jpg.rf.PhfQBmkZ16rTGrg4j0qG.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1055_jpg.rf.LxaAv7Fx4vZRhxsdkx1X.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1054_jpg.rf.CBeFAZAmCV3EbwgvVwYU.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0452_jpg.rf.ZavxHcKYntWLMSyKX3Oz.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0341_jpg.rf.yxyS7cMpHmoAlFkeuNu7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0535_jpg.rf.CiZ3zxn01pUdhwmTPla6.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0411_jpg.rf.AU8ZhmGh96Vr0b120P8j.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0595_jpg.rf.ER1WlwBdDF1Ck2WhTOUb.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0341_jpg.rf.yxyS7cMpHmoAlFkeuNu7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0563_jpg.rf.WgiE9EWoi8KOjwseQUzp.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0341_jpg.rf.yxyS7cMpHmoAlFkeuNu7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0380_jpg.rf.jmawGqXA3B7tVl7kn5Gy.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0440_jpg.rf.XkOKJzTpL1JpkGAS2cJM.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0588_jpg.rf.AC8kZaUVMA1K0yBevr4O.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0604_jpg.rf.KGB4uBOMLW9EZJSHiRVn.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0592_jpg.rf.GWe7zhsldm8Hf2xDt7RA.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0604_jpg.rf.KGB4uBOMLW9EZJSHiRVn.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0599_jpg.rf.1tV8ni3AqvFOsdo9Zrnp.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0575_jpg.rf.4MIIRa0UBVcACvxdqKJo.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1132_jpg.rf.n0lgvBEGuLpWdXG0PzUH.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1131_jpg.rf.CPSdP066FEOFw7OBAwX0.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0576_jpg.rf.n2ZV3ILh0upc8Y5geg3x.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0341_jpg.rf.yxyS7cMpHmoAlFkeuNu7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0483_jpg.rf.lw01lJtNJfO7zLsIMC0S.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0537_jpg.rf.0zbYQK4lAGf2UVYdazoq.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0918_jpg.rf.8ZAta96rbMl7P3WWXX7l.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0919_jpg.rf.WOzR5SSmpVZkhAcdMd8C.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0587_jpg.rf.OSi4ZVvqcSOeRiRksSBO.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0591_jpg.rf.nJkYXXT95LcCI51RCmw6.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0412_jpg.rf.b5nKoxSnWSpYsM5eugnC.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0383_jpg.rf.ztsGUsWPalPsr52Nq7X5.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0464_jpg.rf.ISWovpwgliuIgWrW13Dw.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0341_jpg.rf.yxyS7cMpHmoAlFkeuNu7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0579_jpg.rf.ZXWpqxQKSKQ5dbdwvsyr.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0341_jpg.rf.yxyS7cMpHmoAlFkeuNu7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0578_jpg.rf.Z1MJ4Fg6BrX5UED0LPJr.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0574_jpg.rf.JCilUudiCfjmtAnNy2Xl.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0480_jpg.rf.OXkaaFkkEVU8XJKJ2Ew4.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0341_jpg.rf.yxyS7cMpHmoAlFkeuNu7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0441_jpg.rf.hEeKRzPlgPjECx8xIVqu.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0341_jpg.rf.yxyS7cMpHmoAlFkeuNu7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0453_jpg.rf.aBrcTIOPpztkMYXOdldW.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0341_jpg.rf.yxyS7cMpHmoAlFkeuNu7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1128_jpg.rf.TT5vmM3KGrMi0tJVzh9U.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1131_jpg.rf.CPSdP066FEOFw7OBAwX0.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0519_jpg.rf.PNJ1ZgkbA9XMyf8JbgAQ.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0341_jpg.rf.yxyS7cMpHmoAlFkeuNu7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0378_jpg.rf.bcuYNya7zkd19c04jqMj.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0575_jpg.rf.4MIIRa0UBVcACvxdqKJo.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0481_jpg.rf.X9Gsh5bYlebYpdfiZbpy.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0341_jpg.rf.yxyS7cMpHmoAlFkeuNu7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0405_jpg.rf.YMRWXF3y3qCGjcgiPnn0.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0382_jpg.rf.HYeYyWbSbZpgOkDYg6PI.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1034_jpg.rf.8aLZwc9inn2297Rt0O59.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1033_jpg.rf.gLEwA2tCHOSv72s8Pvpx.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0505_jpg.rf.5EIbrTSbt5mV7apJKCCf.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0517_jpg.rf.xauW8z5bjj8YxvCTy2WH.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1070_jpg.rf.oNMOpnqopTVSGwf30r6U.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1069_jpg.rf.2PmP7mJHYykIugwfdoNO.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0479_jpg.rf.3zeMGNbm82Iprb5vZptL.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0386_jpg.rf.Ydb9e3uCSTpxnqXCj935.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0533_jpg.rf.JcyxKaxL8juuCuzyFWlj.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0379_jpg.rf.a1kFutT7GXK5sBfbibPF.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0968_jpg.rf.AkjKOY375SolYlzCJjCc.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0998_jpg.rf.pxp0GFKFLwewMrPcSgtV.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0893_jpg.rf.qjnNJQ0YIN1NcOJZLM1I.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0900_jpg.rf.hgiMp2PT8Kg2FciEAGjH.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1068_jpg.rf.oaWz0CTqVYu5UzsZolay.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1069_jpg.rf.2PmP7mJHYykIugwfdoNO.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0094_jpg.rf.YOa47MgVtIm0TqySQX3K.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0092_jpg.rf.OFCukhbYgO23J9FxeQdS.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0093_jpg.rf.epkYZshgwxC6Akew0Ki9.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0092_jpg.rf.OFCukhbYgO23J9FxeQdS.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0997_jpg.rf.kgDyXiVKrCWMdjJ0Xk9L.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0998_jpg.rf.pxp0GFKFLwewMrPcSgtV.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1036_jpg.rf.DvvQjREaENLYbsuBsF26.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1037_jpg.rf.omIbITeLG18hAa4ibXYy.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0091_jpg.rf.6zsDeTDsOqRXuzX8xg8P.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0092_jpg.rf.OFCukhbYgO23J9FxeQdS.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1001_jpg.rf.wADxD00LvSfjzAbTubRn.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1000_jpg.rf.ggoevtkdIFDqok1EHAzw.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0205_jpg.rf.gtKq8bzhC8cJtWQV8dmm.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0233_jpg.rf.9sDnGkz3QndqBMgRQFCM.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0486_jpg.rf.dO1hogvftQwRiY7DciZ5.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0585_jpg.rf.GIHFzstx0GJH1LL2qvWy.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0895_jpg.rf.b7OAleTuZpPoBkfQhj4c.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0898_jpg.rf.VGk4GDUYzOG1NZB4rBST.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0664_jpg.rf.K0dTyuprm1oj6I5bnAkj.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1074_jpg.rf.kJvIb5yfGWVdnLi3Wti0.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0531_jpg.rf.XASpI7ubX2PAGOaqm910.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0341_jpg.rf.yxyS7cMpHmoAlFkeuNu7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0520_jpg.rf.0LzHBuIYDKrRZ24x7iHI.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0517_jpg.rf.xauW8z5bjj8YxvCTy2WH.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1112_jpg.rf.Fn1EpiBD3CKdDGF4wWav.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1111_jpg.rf.tqN1RKmm6VZUkXMXGJLE.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1110_jpg.rf.jT7ACcTQb4rddtMDyLIP.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1109_jpg.rf.z0ImM0msM5BcIPNhFuBg.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0105_jpg.rf.7BCjAnCw3U7a5fZ0UJjG.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0152_jpg.rf.6fiHwNPFrtXJpch3Jz9w.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0346_jpg.rf.PvpsOR5xaqpCQjTIAzSd.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0347_jpg.rf.tJugkEag6li9Q4fdZVah.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0348_jpg.rf.RFRSJdrDH50czBa0Vw12.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0613_jpg.rf.Rf98ahORjHHBwRJSbBj6.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0349_jpg.rf.j8zHGn7X8LEzQrFmlpGT.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0347_jpg.rf.tJugkEag6li9Q4fdZVah.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0177_jpg.rf.M8Pc3hRRgrSlpNolbQUk.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0158_jpg.rf.y8854chTIYbB6XeCk6Si.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0498_jpg.rf.UhMPeXGSNd26JbpAlukX.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0537_jpg.rf.0zbYQK4lAGf2UVYdazoq.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0113_jpg.rf.O1mc2dWJeRzFj5VRGkhB.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0176_jpg.rf.gcHUbm8Qi1TLO7k6d7CW.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0182_jpg.rf.0WzJlO6p7ffsJmxhiQXW.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0293_jpg.rf.Hfshs7MuHOHutgiJJfnB.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0527_jpg.rf.kM0bU1PzV9lqDYPxGpQl.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0341_jpg.rf.yxyS7cMpHmoAlFkeuNu7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0388_jpg.rf.SsxzWzN4YfjegvHBBVcX.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0509_jpg.rf.CQzfhFd5GhmOTlTFiTY6.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0492_jpg.rf.twc7Pv3aNA0HGMPLqHJz.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0661_jpg.rf.AhClQYEupRyA2yFBX77w.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0369_jpg.rf.qqEnE0i9de4S76lnAYfI.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0463_jpg.rf.Qci9jcqmXd5CoqI1eQ3E.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0110_jpg.rf.hCcNkH5JEGXZ9j9VxqdU.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0137_jpg.rf.E2DJ3QEr61NV9WnTXXTq.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0219_jpg.rf.Yo8uO3k0fD7YJbBuCqYB.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0135_jpg.rf.Zw4DegLr5QtkXKzbRuXq.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0156_jpg.rf.DqsiYuYhRtFvR6w6lMNg.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0293_jpg.rf.Hfshs7MuHOHutgiJJfnB.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0368_jpg.rf.lh8o5h6mzhFmJ0eKZdNF.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0555_jpg.rf.6UltsOsM2HM1PpNpVLnh.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0198_jpg.rf.I2WpEalolq4YN8VTTNLK.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0135_jpg.rf.Zw4DegLr5QtkXKzbRuXq.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0278_jpg.rf.M1NcT0dm9lRmPtWYB6I7.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0298_jpg.rf.764x0Ka8w1r7Ufhk8GFB.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0214_jpg.rf.csdJIlBLwrCzzAEMLscY.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0215_jpg.rf.1X5sjaQZpntvOMz7tlHY.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0352_jpg.rf.0bvknaiB2Zd5wtuYFPNk.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0540_jpg.rf.51acC2iVzp8fBSED9uss.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0570_jpg.rf.zv5F6UmiAms67R2P8red.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0569_jpg.rf.RucHWbuIVQHaIiHg1XCy.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0268_jpg.rf.1TaeOPJOuXrt928j62Ik.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0211_jpg.rf.LtZ9dJF8OkTiqgzT6SLX.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0269_jpg.rf.yRxRE0K3ue9zjZudmE14.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0211_jpg.rf.LtZ9dJF8OkTiqgzT6SLX.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0188_jpg.rf.VBcrAhjP5dJEqdcLXBdG.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0152_jpg.rf.6fiHwNPFrtXJpch3Jz9w.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0432_jpg.rf.7xX7SoZM3RiBVCfr7OlJ.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0437_jpg.rf.0lYA9GI3l5MM0fi9irXV.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0216_jpg.rf.qrsK8BjJWTLPKdshQlfn.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0260_jpg.rf.5bvRshAwiNFxajxR4yZw.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0213_jpg.rf.lOU1zCaynXJUdvfVqE01.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0293_jpg.rf.Hfshs7MuHOHutgiJJfnB.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0187_jpg.rf.gCX9kFGyfG1afSQvQ3xQ.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0260_jpg.rf.5bvRshAwiNFxajxR4yZw.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0157_jpg.rf.ezhJewBgK7CW8J1KAdUh.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0206_jpg.rf.rsgCplBiuJYGZCFUx79b.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0180_jpg.rf.FF4FHyJ4qLwCEWPVRRzc.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0179_jpg.rf.8IjXrUQ5mV1n26hUXgIa.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0190_jpg.rf.3X7THQFYFFGUxW74Orj0.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0293_jpg.rf.Hfshs7MuHOHutgiJJfnB.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0273_jpg.rf.n0RRCbZ6aCarTcxIrXgl.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0298_jpg.rf.764x0Ka8w1r7Ufhk8GFB.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0376_jpg.rf.4gWR5R1FhMaZpb3Ioc7u.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0377_jpg.rf.yzYqWpswiGzgXe3kO924.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0224_jpg.rf.2CpBnvfMoYpavCLcgVEm.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0179_jpg.rf.8IjXrUQ5mV1n26hUXgIa.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0270_jpg.rf.IdT6oISM6ADw60uRVK6o.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0277_jpg.rf.yvKfQUeATbPbqdwh7t9h.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0186_jpg.rf.TRkBbw2pE0zmiCKBjQlN.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0211_jpg.rf.LtZ9dJF8OkTiqgzT6SLX.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0496_jpg.rf.hBCabF684KIp9pSXwfTb.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0591_jpg.rf.nJkYXXT95LcCI51RCmw6.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0175_jpg.rf.9GXwb9zEF7s1FAbffCr1.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0215_jpg.rf.1X5sjaQZpntvOMz7tlHY.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0209_jpg.rf.vP8Wa60fzSZuIFQRtv0V.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0211_jpg.rf.LtZ9dJF8OkTiqgzT6SLX.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0231_jpg.rf.iibtlqUJl4lvVSReAOpJ.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0260_jpg.rf.5bvRshAwiNFxajxR4yZw.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0309_jpg.rf.R2arr1fseRSQz5kgKXrs.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0148_jpg.rf.DTgviF5ZtQodl6qi6fQu.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0305_jpg.rf.YKT331SKxEXsaaTrpkSJ.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0303_jpg.rf.eGH0a0xaKgGbGrUo8hRS.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0307_jpg.rf.eF9c9zJcN8aogJKKQeBK.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0303_jpg.rf.eGH0a0xaKgGbGrUo8hRS.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0159_jpg.rf.8wvjnGm6f4zHk4xTPfjW.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0660_jpg.rf.7fk8oA75I0yK3rr9rBhz.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0299_jpg.rf.yBwpjKViC9U4dYNRT8du.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0298_jpg.rf.764x0Ka8w1r7Ufhk8GFB.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0302_jpg.rf.0x2Y2j2MYlN26wW3lV02.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0301_jpg.rf.bLTkzDqBZJ5xcmvch4fC.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0243_jpg.rf.4uJggBlsxc3WDGLhsjKz.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0179_jpg.rf.8IjXrUQ5mV1n26hUXgIa.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0283_jpg.rf.VY5rhF3CXjJj5htBkpdC.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0267_jpg.rf.PpCczfkW4b9SURURZMWP.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0245_jpg.rf.EsoRQU6Sc4JtOGxMGYVR.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0238_jpg.rf.MyEPbTPYUTlB9SV5D1Yt.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0442_jpg.rf.FV6gLbGLEN0rAdwIMe8v.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0439_jpg.rf.aCkOypNiqHxLA901Kmyg.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0207_jpg.rf.qPKTm9AViQx9ZW8WQynY.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0211_jpg.rf.LtZ9dJF8OkTiqgzT6SLX.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0178_jpg.rf.iEj2IOs85YyRskUycLI5.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0189_jpg.rf.51RROK2fHmBdejfK2NXU.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0217_jpg.rf.NOdUCzVoQaAl6vOWeZKR.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0265_jpg.rf.cJEa9qVfnJfgxd4EOVOL.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0235_jpg.rf.P42Sp5MiJoENyziWmNu6.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0134_jpg.rf.wWGZWw67DZQw9ApFyYEr.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0458_jpg.rf.xNbqYYjObMBapU2Krrbv.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0445_jpg.rf.Rn2LBWygU7JwU0MgZFQq.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0160_jpg.rf.tD5QlT3PszKFCkmfNoEC.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0134_jpg.rf.wWGZWw67DZQw9ApFyYEr.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0487_jpg.rf.A3mDX8gpMaSEhhYyU2Be.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0604_jpg.rf.KGB4uBOMLW9EZJSHiRVn.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0121_jpg.rf.I92rRgy9xAMsHKbEUEBm.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0122_jpg.rf.yBstngrvCnbibhr8VDaN.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0562_jpg.rf.hAK4n9DFP1Vys1AxA9jd.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0561_jpg.rf.YPrhzzLbIE4wGiNBfSpa.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0193_jpg.rf.rQY2sUCZARu02hufiYq5.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0293_jpg.rf.Hfshs7MuHOHutgiJJfnB.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0249_jpg.rf.chN9KJ29NatFqFydwUIs.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0137_jpg.rf.E2DJ3QEr61NV9WnTXXTq.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0304_jpg.rf.v2G3ok1mjh1bKqNhuLQH.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0303_jpg.rf.eGH0a0xaKgGbGrUo8hRS.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0288_jpg.rf.T9Sb2ZtvuB8OLAuLww30.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0211_jpg.rf.LtZ9dJF8OkTiqgzT6SLX.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0263_jpg.rf.bDz1Vt8BqZGZIScfM7uX.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0137_jpg.rf.E2DJ3QEr61NV9WnTXXTq.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0250_jpg.rf.3apWnyHxK28BR9FLdTuC.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0238_jpg.rf.MyEPbTPYUTlB9SV5D1Yt.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0251_jpg.rf.qaAfr49sNKis8SxkMn2W.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0238_jpg.rf.MyEPbTPYUTlB9SV5D1Yt.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0208_jpg.rf.cn1wl6jcnBnle6F0MKRa.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0297_jpg.rf.NravKHCR67APCvuWKxjI.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0285_jpg.rf.9Xpyl2mfMVmpJ1QC50ww.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0195_jpg.rf.HuWxJ9tYIVeNehlEYcAD.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0556_jpg.rf.BQkfLZHJ3XdcaugdcLG7.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0463_jpg.rf.Qci9jcqmXd5CoqI1eQ3E.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0149_jpg.rf.Iluw85XsdRqvN3WiDB0x.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0179_jpg.rf.8IjXrUQ5mV1n26hUXgIa.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0130_jpg.rf.cx1aWov5JdgiYbtbDhDn.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0244_jpg.rf.C94Gs9sgGGAnLs8SzPqR.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0200_jpg.rf.njePoP2WY9JmyJbjWZlY.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0280_jpg.rf.KVSDaiRYybI10C5TyiI1.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0864_jpg.rf.MsQxqumEA8LQmeXBwVGp.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0983_jpg.rf.6Jvac50lvw5USGQVpAU2.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0287_jpg.rf.5WKsbeOqrwVAr9U2S4xP.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0211_jpg.rf.LtZ9dJF8OkTiqgzT6SLX.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0037_jpg.rf.U89INzChQt3HFkSDA2ut.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0039_jpg.rf.D1cUAFGvBQIy8dvoB6sI.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0034_jpg.rf.HEkrQuUmzOZnlWs6j0wY.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0047_jpg.rf.G5QtzNgAUGP5tOIiRgI7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0073_jpg.rf.PKCuAuKJXwrt0KFKcUsh.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0038_jpg.rf.CstGSymMIkKx3Z6OY5KE.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0141_jpg.rf.bycK0x1EXw3EBmYtKDHl.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0139_jpg.rf.qUFu72vmKMnOgSRPKoDj.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0286_jpg.rf.JUdjWkjHWboRb1Un0aFj.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0211_jpg.rf.LtZ9dJF8OkTiqgzT6SLX.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0306_jpg.rf.2mpwzX6FFALIf0ZcZN9W.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0303_jpg.rf.eGH0a0xaKgGbGrUo8hRS.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0699_jpg.rf.5pBrKZQeVHZPzEQkAtl5.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0701_jpg.rf.47niwqffsjnOoFDKJLFl.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0150_jpg.rf.3ZPk1dyzh0TmXAk2qRG4.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0137_jpg.rf.E2DJ3QEr61NV9WnTXXTq.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0026_jpg.rf.hytUcxNAtPrzS8Q0sNKN.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0028_jpg.rf.sdMNGfbhlcsinqfnEw9P.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0875_jpg.rf.UBrrmG8yXaQvYmsnZ9tb.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0861_jpg.rf.ITSqgRcyMOK1fUHTEMcD.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0294_jpg.rf.871QFDthnjfZ6SYjph2Z.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0293_jpg.rf.Hfshs7MuHOHutgiJJfnB.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0258_jpg.rf.Z5DsPDutoZp9DASrvqAT.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0153_jpg.rf.8CHvPGYJsuYZYo3jno0z.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0036_jpg.rf.nJPAVOtfNsHLaDR4jJOG.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0028_jpg.rf.sdMNGfbhlcsinqfnEw9P.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0035_jpg.rf.znSvdJdsJ6i0Yw1LAg6r.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0028_jpg.rf.sdMNGfbhlcsinqfnEw9P.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0024_jpg.rf.0GHbI4y6Ddd2jclS8xUa.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0047_jpg.rf.G5QtzNgAUGP5tOIiRgI7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0511_jpg.rf.07aohBejAtvewDk046cT.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0434_jpg.rf.8KJD9ie4PYj6PM6w5n1U.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0865_jpg.rf.nkH6lCKjkApKEJ67VPqo.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0866_jpg.rf.37Fcgm9mSerKywHV8kNV.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0030_jpg.rf.MIfnlrutffzdbmyMFSVO.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0038_jpg.rf.CstGSymMIkKx3Z6OY5KE.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0045_jpg.rf.8kkDPRflhVCRBXFh6EaZ.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0047_jpg.rf.G5QtzNgAUGP5tOIiRgI7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0072_jpg.rf.jja8WkWbNBoUla03vqZF.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0028_jpg.rf.sdMNGfbhlcsinqfnEw9P.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0781_jpg.rf.IqFJBBbRMp1DcTRJEHn5.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0768_jpg.rf.QdBM38Rd5HkVgjfBEIvy.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0031_jpg.rf.BNxjqf6VnLopK219cebg.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0028_jpg.rf.sdMNGfbhlcsinqfnEw9P.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0048_jpg.rf.rF7jHqlCXotGGWrJNwkA.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0047_jpg.rf.G5QtzNgAUGP5tOIiRgI7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0046_jpg.rf.3pDkWJdXBvNeINMUJlfK.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0047_jpg.rf.G5QtzNgAUGP5tOIiRgI7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0059_jpg.rf.EZUoDvLUtgOwxhtKgHa2.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0058_jpg.rf.jcoE3ij4FCVzxHay8F93.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0129_jpg.rf.5bbeNmmj2DqZChaO9lyv.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0152_jpg.rf.6fiHwNPFrtXJpch3Jz9w.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0029_jpg.rf.FluAuVrlHfMCZiQyZDwI.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0028_jpg.rf.sdMNGfbhlcsinqfnEw9P.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0252_jpg.rf.PvzNCCWYZxyWKqx2KWdk.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0238_jpg.rf.MyEPbTPYUTlB9SV5D1Yt.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0032_jpg.rf.tfyViHUEyC5g4IAQ8oCh.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0047_jpg.rf.G5QtzNgAUGP5tOIiRgI7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0021_jpg.rf.2KjJ1K2fCDuaGFkFhgm7.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0047_jpg.rf.G5QtzNgAUGP5tOIiRgI7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0027_jpg.rf.Yu2gGpfdio9hAb9l4Jl4.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0028_jpg.rf.sdMNGfbhlcsinqfnEw9P.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0025_jpg.rf.yrSRl87wwkdtrefVeOdT.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0028_jpg.rf.sdMNGfbhlcsinqfnEw9P.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0023_jpg.rf.5zolxcvkmDGdXU5s9xPR.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0028_jpg.rf.sdMNGfbhlcsinqfnEw9P.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0823_jpg.rf.Ck0xdcx4dbQpSO02AHK2.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0824_jpg.rf.O4MbRtHvUsYqTRDACV9m.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0131_jpg.rf.5JBmn0N66dMrAEZ0oVfO.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0189_jpg.rf.51RROK2fHmBdejfK2NXU.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0057_jpg.rf.up3NidIadMOZOkxw2lIZ.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0058_jpg.rf.jcoE3ij4FCVzxHay8F93.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0291_jpg.rf.kINvTxjbmClzwwXZTKBP.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0260_jpg.rf.5bvRshAwiNFxajxR4yZw.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0052_jpg.rf.3rNR2qe7wQtTNEVzTrdp.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0042_jpg.rf.x8DRhXmqXO0TziyoZnXc.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0758_jpg.rf.GIBRA9Yf1ctoNFQRI4Nq.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0741_jpg.rf.e0Zr3Rj1XSfAMDGdsOfW.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0020_jpg.rf.tM7weDGTYPCBjAMfE7b4.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0067_jpg.rf.O53Ekqle6MLpUjUzotGe.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0146_jpg.rf.2LkCjuHnn9Stmxg8vX9G.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0139_jpg.rf.qUFu72vmKMnOgSRPKoDj.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0043_jpg.rf.wOcwCYXAoZclXSl0Gtd1.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0044_jpg.rf.S1OY6SVTVx1wtS8GXSU8.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0101_jpg.rf.B9iy8ZXpzASvTqtcsLkH.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0098_jpg.rf.BFDPGXJD7GbHqFKBKEr2.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0022_jpg.rf.PNaYP1e5GuY4HiElFxnM.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0047_jpg.rf.G5QtzNgAUGP5tOIiRgI7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0199_jpg.rf.kAKcMD4PnW58uhWlWKV7.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0832_jpg.rf.8DQcU0v0uBO0p0fbFhal.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0821_jpg.rf.yql8ez8l8KuXexCicjzw.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0824_jpg.rf.O4MbRtHvUsYqTRDACV9m.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0117_jpg.rf.f4iBD6oxZkQA68XLkCFE.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0120_jpg.rf.ALEuCYSdzoUbgMQuJJyp.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0237_jpg.rf.O3IQExhkGMvNdJ5ukXFF.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0215_jpg.rf.1X5sjaQZpntvOMz7tlHY.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0300_jpg.rf.GN2K56znT001suaHgdB4.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0137_jpg.rf.E2DJ3QEr61NV9WnTXXTq.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0062_jpg.rf.SrSU7kpK82v9UUm66p6Q.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0028_jpg.rf.sdMNGfbhlcsinqfnEw9P.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0055_jpg.rf.AczHM3Cc1n1GyNnC09hx.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0042_jpg.rf.x8DRhXmqXO0TziyoZnXc.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0185_jpg.rf.LW8PGqKA1Qz4hMPeBKBZ.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0215_jpg.rf.1X5sjaQZpntvOMz7tlHY.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0056_jpg.rf.ZkhFJ8MFsK5I67zRnYOJ.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0042_jpg.rf.x8DRhXmqXO0TziyoZnXc.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0060_jpg.rf.Pg0GKTWKdgIavcGQrxNj.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0047_jpg.rf.G5QtzNgAUGP5tOIiRgI7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0771_jpg.rf.MQMgKjXyy4BTa5sH5kaw.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0772_jpg.rf.uBvv3S6Z8PGfYtD3D2E8.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0051_jpg.rf.LvIMdaLztqCl5SUejHOH.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0042_jpg.rf.x8DRhXmqXO0TziyoZnXc.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0061_jpg.rf.Hg2hFKh07GDUH5kU8mKu.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0047_jpg.rf.G5QtzNgAUGP5tOIiRgI7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0725_jpg.rf.m7o2xdF3vPbPKzs2HbQ5.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0440_jpg.rf.XkOKJzTpL1JpkGAS2cJM.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0822_jpg.rf.1oV4f1g4RGy1fHfufWbB.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0565_jpg.rf.aVbdSY84S1yN2KJGbhdU.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0097_jpg.rf.ttrLj1zz1bfDinTwMvVh.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0099_jpg.rf.EGi5KVziA9cH0MMVIspP.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0054_jpg.rf.xsdFtKDAh5ybKBQolXpp.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0014_jpg.rf.xrQmvzGyfRGb1IeWRfaQ.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0077_jpg.rf.XXkJS60gttbzjVz0ycEd.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0044_jpg.rf.S1OY6SVTVx1wtS8GXSU8.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0096_jpg.rf.TZfD1PpKI5Rk1awaArsr.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0098_jpg.rf.BFDPGXJD7GbHqFKBKEr2.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0053_jpg.rf.VbUgfW0XDqcX5YrcNVu4.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0014_jpg.rf.xrQmvzGyfRGb1IeWRfaQ.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0018_jpg.rf.yYzHaNoDjyV9odcr3FND.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0016_jpg.rf.dgm7pQxLFh8bJ79gCxIZ.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0820_jpg.rf.E9X0ELg2L999Jcs9lyD3.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0565_jpg.rf.aVbdSY84S1yN2KJGbhdU.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0786_jpg.rf.rxPWQSrz8t7CgxaPcepF.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0788_jpg.rf.2JHyAVyYrMQQQmr05TpQ.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0019_jpg.rf.1MW4tnwJkwhS6nrlnTTG.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0083_jpg.rf.QZ3AU75tGdcwrXRourwG.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0017_jpg.rf.0isMf8mPYJK1G0kzQOLX.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0016_jpg.rf.dgm7pQxLFh8bJ79gCxIZ.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0002_jpg.rf.BLEoFKGciXAXcDYSmAKZ.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0075_jpg.rf.p4kydam8oL1kZngFP29C.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0558_jpg.rf.BtXB437h61k4BqJj9arZ.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0504_jpg.rf.UXOOomB40xOF0sSfSW0T.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0071_jpg.rf.7Ga7URgqO419Jqoj6VRs.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0067_jpg.rf.O53Ekqle6MLpUjUzotGe.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0009_jpg.rf.7pYs9YOSRSo0nbaBj2Vn.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0016_jpg.rf.dgm7pQxLFh8bJ79gCxIZ.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0015_jpg.rf.sa9Y8PVyxBW75yRXxf5F.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0431_jpg.rf.iGRT6tlXbpoh7Mi3DPDi.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0069_jpg.rf.r2GojvuDx9prbmCF0pQx.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0044_jpg.rf.S1OY6SVTVx1wtS8GXSU8.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0100_jpg.rf.TDcIPEezyzP2FXrVa6QF.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0099_jpg.rf.EGi5KVziA9cH0MMVIspP.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0736_jpg.rf.AHmwlHksldGjSf12kK8H.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0747_jpg.rf.8FOdwXa1JhRZdSdEOkJg.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0711_jpg.rf.Ys2fMrFEMj3hex7PEV7J.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0712_jpg.rf.akBeoVNlq1zEFLYZrsIC.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0007_jpg.rf.HhPiI6Ck348Jle4dizAM.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0016_jpg.rf.dgm7pQxLFh8bJ79gCxIZ.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0168_jpg.rf.vTXBa32lAG6lyflRUXpe.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0158_jpg.rf.y8854chTIYbB6XeCk6Si.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0012_jpg.rf.g35In0XPC2muZ3iTqsOg.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0083_jpg.rf.QZ3AU75tGdcwrXRourwG.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0715_jpg.rf.B369tixYtoRdDV66Atog.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0716_jpg.rf.aPRcdafffahHIc4y1qdm.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0068_jpg.rf.5G7NpQcrkA92QsvQbhv2.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0047_jpg.rf.G5QtzNgAUGP5tOIiRgI7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0704_jpg.rf.oNEE3J80DxMZeN41VrPJ.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0705_jpg.rf.XFi0wY4UUWR37SXQ0jT7.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0005_jpg.rf.5EwusOg62A92ZjE0OegR.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0083_jpg.rf.QZ3AU75tGdcwrXRourwG.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0266_jpg.rf.GviwNqo9ox62ufd3utke.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0189_jpg.rf.51RROK2fHmBdejfK2NXU.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0074_jpg.rf.RVptbSLUskwe4B6Pc6Dy.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0083_jpg.rf.QZ3AU75tGdcwrXRourwG.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0011_jpg.rf.HxzZMkZrVyW7Dq0kCKak.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0006_jpg.rf.3ShpxB6cWCzsHVhZ57un.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0515_jpg.rf.NFcjMGKi026NBp4tJYew.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0584_jpg.rf.vIBeYMBoD1Od0FihgSTd.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0008_jpg.rf.StemzS4cYCK8T4M6Qkew.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0083_jpg.rf.QZ3AU75tGdcwrXRourwG.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0874_jpg.rf.IsezMoZ4tW87MMY6IEzr.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0861_jpg.rf.ITSqgRcyMOK1fUHTEMcD.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0151_jpg.rf.yRcOplLbxt3IiQ4oqBaV.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0215_jpg.rf.1X5sjaQZpntvOMz7tlHY.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0078_jpg.rf.1E0Ireim9lfGtiNOYbrB.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0028_jpg.rf.sdMNGfbhlcsinqfnEw9P.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0070_jpg.rf.NRq1TGyMQcf3zBlDRsfq.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0067_jpg.rf.O53Ekqle6MLpUjUzotGe.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0064_jpg.rf.0pb2AeX11DIGwdZ5YXFQ.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0016_jpg.rf.dgm7pQxLFh8bJ79gCxIZ.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0066_jpg.rf.V8Wikza7oCBD6jNy4V6i.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0016_jpg.rf.dgm7pQxLFh8bJ79gCxIZ.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0081_jpg.rf.T2pdkonZQLqlKPpvs8NL.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0067_jpg.rf.O53Ekqle6MLpUjUzotGe.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0271_jpg.rf.iZN0iXCq5LSub5FOoATA.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0135_jpg.rf.Zw4DegLr5QtkXKzbRuXq.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0079_jpg.rf.UjjiBtOnGD7xoH9yiKqB.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0067_jpg.rf.O53Ekqle6MLpUjUzotGe.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0734_jpg.rf.8DaRzFmgDjniBi2LHAJt.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0747_jpg.rf.8FOdwXa1JhRZdSdEOkJg.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0065_jpg.rf.A5AyQdgw7EH1RZG0u6Vk.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0049_jpg.rf.BmXWbXj5gNcnflXwbkqY.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0080_jpg.rf.6W0VHBCcxYyqoKGDhtLD.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0067_jpg.rf.O53Ekqle6MLpUjUzotGe.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0063_jpg.rf.0BGXzSAyhAOVbYho4s9P.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0042_jpg.rf.x8DRhXmqXO0TziyoZnXc.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0087_jpg.rf.A3HGZttsjPaxXBcoFLGP.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0042_jpg.rf.x8DRhXmqXO0TziyoZnXc.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0877_jpg.rf.0VdaHGh8JBoI6ZKuMHdY.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0879_jpg.rf.tnLHlz2N3OXqfGc4BnKP.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0082_jpg.rf.ZVbPW5syq3qjqZHQd65Z.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0014_jpg.rf.xrQmvzGyfRGb1IeWRfaQ.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0366_jpg.rf.9YrxB5nP00Xb0BmEh2RM.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0195_jpg.rf.HuWxJ9tYIVeNehlEYcAD.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0086_jpg.rf.aBpakLI0gEeTvl6nQwC9.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0083_jpg.rf.QZ3AU75tGdcwrXRourwG.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0085_jpg.rf.y8RsiBsbY63GImTdNZR0.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0090_jpg.rf.3UZjskmgiRWqUK2DezZp.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0727_jpg.rf.LHo7leroZsLnuapv6bKr.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0728_jpg.rf.ZScNRFb87q0c655kesK2.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0710_jpg.rf.ABDcK9djz9jt2i3MsriQ.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0772_jpg.rf.uBvv3S6Z8PGfYtD3D2E8.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0764_jpg.rf.YLpJdx99woWUlbAoZQ1X.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0763_jpg.rf.05ifdwFHxpAC5ivKbzK0.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0739_jpg.rf.jQ8F9sqPz9gNWduJT1Ya.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0611_jpg.rf.TxBt3ptAFy7OUuM5BLkm.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0809_jpg.rf.bWd6rLyVzLv8dcpxhl2G.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0810_jpg.rf.PkxZShO8fHDRY7g2tsxk.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0163_jpg.rf.uVJB8by8THTwoP1ajKQg.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0109_jpg.rf.4I4ZoBzCNd3NiCwdz7nD.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0748_jpg.rf.3oVgxRXQKXfNlRMUEdpu.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0740_jpg.rf.uCButCkrVtoDRFa6T3YF.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0123_jpg.rf.tpgNbYipcExn45593ZdA.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0215_jpg.rf.1X5sjaQZpntvOMz7tlHY.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0143_jpg.rf.5RcOtuA28S4zPYTEmGeb.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0293_jpg.rf.Hfshs7MuHOHutgiJJfnB.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0703_jpg.rf.KnQ895GEd5q6NFak333R.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0124_jpg.rf.EcW2Jy4JxIgYUdVTKv1M.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0264_jpg.rf.lrRELLsSbnvK7GBXvqMW.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0211_jpg.rf.LtZ9dJF8OkTiqgzT6SLX.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0225_jpg.rf.SFZSuSedPL6CiWGMjiPg.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0293_jpg.rf.Hfshs7MuHOHutgiJJfnB.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0210_jpg.rf.tj4IMX31RA2L65oTQVKT.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0298_jpg.rf.764x0Ka8w1r7Ufhk8GFB.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0931_jpg.rf.qLQiwZx1sTUlR4zuRhRr.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0930_jpg.rf.qctKlJmcvMCg1Mt71ewj.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0144_jpg.rf.ZPfEgPJZcJH7X5KFeThI.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0211_jpg.rf.LtZ9dJF8OkTiqgzT6SLX.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0805_jpg.rf.XPDY8MNPhV57broicQJK.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0807_jpg.rf.ztIT9sdYDW48vE0RAMob.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0169_jpg.rf.0CV5SDtEEl20Jyl6jHeK.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0158_jpg.rf.y8854chTIYbB6XeCk6Si.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0939_jpg.rf.jzzFGprln0vH3Z0aUJW7.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0855_jpg.rf.4x0X18sOoRhJQgVn6dga.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0795_jpg.rf.Zi2LEGIi1D9Wz9wPKD2n.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0803_jpg.rf.C8lj5cbBhzNWxp8tjuOP.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0721_jpg.rf.AWBrmL2m5IBQYkCLoi2l.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0818_jpg.rf.iknJs0HX4oE9q1U23ekd.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0811_jpg.rf.TtCfeNzyjNiVMMG4QiQM.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0804_jpg.rf.24HGdryExNCgqr9p1QgM.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0171_jpg.rf.5RuTZxjN2UoCI9IQaTG5.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0215_jpg.rf.1X5sjaQZpntvOMz7tlHY.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0223_jpg.rf.bL8cdTriHkIwySBFeFIh.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0204_jpg.rf.jimhYG6esTFC3cQDOr0M.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0860_jpg.rf.PvDZiE0CZp01vYlLJrYV.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0876_jpg.rf.THhzZCG5p8xbvymKTu0E.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0857_jpg.rf.L13J2vVQj6WGcEoIAIEv.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0858_jpg.rf.GY8XrF6O1Ww6cd4RAwWT.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0170_jpg.rf.J3DTvjLpt5qFB7xhjnkG.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0260_jpg.rf.5bvRshAwiNFxajxR4yZw.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0849_jpg.rf.BYBt35Uj2F9I8urICrtC.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0858_jpg.rf.GY8XrF6O1Ww6cd4RAwWT.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1057_jpg.rf.NRk4NT4iU0zAugzkvK4G.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1058_jpg.rf.IpEJ1740hMbXh2yR2h0Y.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image1008_jpg.rf.78vt8NTrzQPPObpy7adW.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image1009_jpg.rf.23iU7ofNDCn5quAsabXf.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0194_jpg.rf.0GoDvqrrnwjA7b0IbOAG.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0429_jpg.rf.0nebX1btuMvF2vFjqarW.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0259_jpg.rf.BHaKvzJMhll94dSlzCIW.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0107_jpg.rf.bI6OiAlZLz8X9wEzvK3y.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0226_jpg.rf.HtyvRMkz6OXVgsfLT0WJ.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0138_jpg.rf.AosE4qK4BosgDN6WhHAa.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0262_jpg.rf.8xS9hAe58piWq3baUJet.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0164_jpg.rf.A56zB48QZ76WyBJ4Iy0J.jpg",
+      "reason": "diversity_subset_exclusion"
+    },
+    {
+      "image": "datasets\\traffic_yolo\\images\\train\\Image0236_jpg.rf.aT94dLrOD9HrgoVH1GkV.jpg",
+      "representative": "datasets\\traffic_yolo\\images\\train\\Image0179_jpg.rf.8IjXrUQ5mV1n26hUXgIa.jpg",
+      "reason": "diversity_subset_exclusion"
+    }
+  ]
+}

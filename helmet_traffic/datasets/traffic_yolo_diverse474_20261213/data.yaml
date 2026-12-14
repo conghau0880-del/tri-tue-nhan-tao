@@ -1,0 +1,9 @@
+# Root defaults to this YAML file's directory (portable).
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: rider
+  1: no_helmet
+  2: bike
+  3: helmet
